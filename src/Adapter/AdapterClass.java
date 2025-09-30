@@ -11,13 +11,13 @@ public class AdapterClass implements InterfaceClassic {
     //реализуем новую логику получения данных используя старый метод
     @Override
     public String getData() {
-        return oldClassObj.getData().toUpperCase(); //тут реализуется логика конвертация данных под нужный формат
+        return oldClassObj.getLegacyData().toUpperCase(); //тут реализуется логика конвертация данных под нужный формат
     }
 
     public static void main(String[] args) {
         OldClass old = new OldClass();
         AdapterClass adapter = new AdapterClass(old);
-        System.out.println(old.getData());
+        System.out.println(old.getLegacyData());
         System.out.println(adapter.getData());
     }
 }

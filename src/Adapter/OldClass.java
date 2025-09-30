@@ -1,9 +1,8 @@
 package Adapter;
 //клас который необходимо адаптировать
-public class OldClass implements InterfaceClassic{
+public class OldClass {
 
-    @Override
-    public String getData() {
+    public String getLegacyData() {
         return "data In Format One";
     }
 }
